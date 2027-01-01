@@ -11,7 +11,7 @@ I build online stores, website tools, SEO and automation.
 
 ### About
 
-- 💻 Coding since **2019** (<!-- YEARS:START -->7<!-- YEARS:END --> years)
+- 💻 Coding since **2019** (<!-- YEARS:START -->8<!-- YEARS:END --> years)
 - 🚀 Working in Go and Rust
 - 🧩 Into low-level programming, web development and anything I can automate
 - 📍 Jakarta, Indonesia
